@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Nabiya Maredia · AI Implementation</title>
+<meta name="description" content="Nabiya Maredia: training for AI implementation management. Weekly builds and case studies in customer support and operations AI.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Instrument+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap">
+<style>
+:root{--bg:#eef2f0;--surface:#fff;--ink:#13201c;--muted:#5a6a65;--line:#d3dcd8;--accent:#1d4fd8;--go:#17784f;
+--display:"Bricolage Grotesque",system-ui,sans-serif;--body:"Instrument Sans",system-ui,sans-serif;--mono:"JetBrains Mono",ui-monospace,monospace}
+@media (prefers-color-scheme:dark){:root{--bg:#0e1513;--surface:#16201d;--ink:#e4ece9;--muted:#93a49f;--line:#28352f;--accent:#7097ff;--go:#4cc28d;color-scheme:dark}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 var(--body);padding:48px max(16px,env(safe-area-inset-left)) 64px}
+main{max-width:880px;margin:0 auto;display:flex;flex-direction:column;gap:40px}
+h1,h2{font-family:var(--display);margin:0;line-height:1.15;text-wrap:balance}
+h1{font-size:clamp(32px,6vw,52px)} h2{font-size:22px}
+.label{font:600 11px var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.lede{font-size:19px;max-width:60ch;color:var(--muted)}
+.status{display:flex;flex-wrap:wrap;gap:10px}
+.chip{background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:10px 14px}
+.chip b{display:block;font:600 18px var(--mono)}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:18px;display:flex;flex-direction:column;gap:8px}
+.card.soon{border-style:dashed;color:var(--muted)}
+.track{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:8px}
+.skill{display:flex;justify-content:space-between;gap:8px;border-bottom:1px solid var(--line);padding:8px 0}
+.skill span:last-child{font:600 13px var(--mono);color:var(--muted)}
+.skill.done span:last-child{color:var(--go)}
+ol.log{margin:0;padding-left:20px;display:flex;flex-direction:column;gap:10px}
+a{color:var(--accent)}
+footer{color:var(--muted);font-size:14px}
+</style>
+</head>
+<body>
+<main>
+<header style="display:flex;flex-direction:column;gap:14px">
+  <div class="label">AI implementation · customer support & operations</div>
+  <h1>Nabiya Maredia</h1>
+  <p class="lede" style="margin:0">Former front-end developer (4 years, React/Node) retraining for AI implementation roles: scoping, integrating and measuring AI in real customer workflows. This page shows the work as it happens, week by week.</p>
+  <div class="status">
+    <div class="chip"><span class="label">Program</span><b>Week 1 of 40</b></div>
+    <div class="chip"><span class="label">Started</span><b>Nov 30, 2026</b></div>
+    <div class="chip"><span class="label">Case studies</span><b>0 of 3</b></div>
+  </div>
+</header>
+
+<section style="display:flex;flex-direction:column;gap:14px">
+  <h2>Case studies</h2>
+  <div class="cards">
+    <div class="card soon"><span class="label">Planned · Feb 2027</span><b>AI support agent for a small online business</b><span>Discovery, implementation plan, integration, eval report with before/after metrics, training guide, demo video.</span></div>
+    <div class="card soon"><span class="label">Planned · Mar 2027</span><b>Client implementation #1</b><span>A real nonprofit or small business. Details published with the client's permission.</span></div>
+    <div class="card soon"><span class="label">Planned · Jun 2027</span><b>Client implementation #2</b><span>CRM integration and cloud deployment.</span></div>
+  </div>
+</section>
+
+<section style="display:flex;flex-direction:column;gap:14px">
+  <h2>Skills in progress</h2>
+  <div class="track">
+    <div class="skill"><span>LLMs & agents</span><span>in progress</span></div>
+    <div class="skill"><span>APIs & integrations</span><span>in progress</span></div>
+    <div class="skill"><span>Python for automation</span><span>in progress</span></div>
+    <div class="skill"><span>Implementation delivery</span><span>upcoming</span></div>
+    <div class="skill"><span>AI evaluation & metrics</span><span>upcoming</span></div>
+    <div class="skill"><span>SQL & data migration</span><span>upcoming</span></div>
+    <div class="skill"><span>Customer-facing delivery</span><span>upcoming</span></div>
+    <div class="skill"><span>CRM (HubSpot)</span><span>upcoming</span></div>
+    <div class="skill"><span>Demos & POCs</span><span>upcoming</span></div>
+    <div class="skill"><span>Cloud (AWS)</span><span>upcoming</span></div>
+    <div class="skill"><span>AI security & governance</span><span>upcoming</span></div>
+    <div class="skill"><span>Solutions engineering</span><span>upcoming</span></div>
+  </div>
+</section>
+
+<section style="display:flex;flex-direction:column;gap:14px">
+  <h2>Weekly log</h2>
+  <ol class="log" reversed>
+    <li><b>Week 1 (starts Nov 30):</b> how LLMs work, HTTP/REST, first LLM API calls, first Python program.</li>
+  </ol>
+</section>
+
+<footer>Code for every week lives on <a href="https://github.com/nabiya15">GitHub</a>. Updated every Sunday.</footer>
+</main>
+</body>
+</html>
